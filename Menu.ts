@@ -1,4 +1,9 @@
 import readlinesync = require("readline-sync");
+import { AgendamentoCabelo } from "./src/model/AgendamentoCabelo";
+import { AgendamentoController } from "./src/controller/AgendamentoController";
+import { AgendamentoBarba } from "./src/model/AgendamentoBarba";
+import { AgendamentoCombo } from "./src/model/AgendamentoCombo";
+import { AgendamentoSobrancelha } from "./src/model/AgendamentoSobrancelha";
 
 interface Cliente {
   id: number;
